@@ -17,7 +17,7 @@ class MyApp extends StatelessWidget {
         
         ),
         body: Center(
-          child: Text('Hola Mundo, Hola Werachamo'),
+          child: Text('Hola Mundo'),
         ),
         floatingActionButton:  
         FloatingActionButton(
